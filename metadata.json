@@ -1,0 +1,7 @@
+{
+  "name": "AutoCare OnDemand",
+  "description": "On-demand mobile car maintenance service in Oman with dynamic vehicle configuration, live price estimation, and seamless WhatsApp integration.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
